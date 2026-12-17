@@ -1,0 +1,6 @@
+__pycache__/
+env/
+venv/
+# Images envoyées par les utilisateurs : ne jamais publier
+flask-app/app/static/uploads/*
+!flask-app/app/static/uploads/.gitkeep

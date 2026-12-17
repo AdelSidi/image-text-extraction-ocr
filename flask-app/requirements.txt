@@ -1,0 +1,11 @@
+# Versions d'origine du projet (Python 3.6 à 3.8), sauf OpenCV : 4.2.0.32 remplacé par 4.2.0.34
+opencv-python-headless==4.2.0.34
+pytesseract==0.3.7
+numpy==1.19.3
+Flask==1.1.1
+Pillow==8.0.1
+# Ajout : Flask 1.1.1 ne fonctionne pas avec les versions récentes de ces paquets
+Jinja2<3.1
+MarkupSafe<2.1
+Werkzeug<2.1
+itsdangerous<2.1
